@@ -4,7 +4,7 @@
   <img src="./webcore-hero.jpg" alt="A maximalist Y2K internet collage combining glossy aqua nature, glitter stickers, old web windows and a millennium rollover display" width="100%" />
 </p>
 
-<h1 align="center">NINGZHIHAN'S WORLD WIDE HOME</h1>
+<h1 align="center">PHARMAKON'S WORLD WIDE HOME</h1>
 
 <p align="center">
   <code>personal homepage v2.000</code><br />
@@ -35,7 +35,7 @@
     </td>
     <td width="45%" valign="top">
       <h3>NOW ONLINE</h3>
-      <pre>USER     : NingzhiHan
+      <pre>USER     : 药讯
 MODE     : AQUA / GLITTER
 LINK     : 56K SIMULATION
 STATUS   : STILL LOADING
